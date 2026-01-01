@@ -1,0 +1,20 @@
+.admin-sidebar {
+  width: 200px;           /* ⭐ يخليها عاليسار */
+  background-color: #f5f5f5;
+  padding: 20px;
+  display: flex;
+  flex-direction: column; /* ⭐ تحت بعض */
+  gap: 10px;
+}
+
+.admin-sidebar button {
+  padding: 10px;
+  border: none;
+  background: #e0e0e0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.admin-sidebar button:hover {
+  background: #cfd8dc;
+}

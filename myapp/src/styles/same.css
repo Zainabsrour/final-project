@@ -1,0 +1,8 @@
+@font-face {
+  font-family: 'MyFont';
+  src: url('../Assets/fonts/MyFont.ttf') format('truetype');
+}
+
+.samefont{
+    font-family: 'MyFont';
+}

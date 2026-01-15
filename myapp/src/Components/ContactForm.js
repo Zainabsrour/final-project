@@ -2,7 +2,6 @@ import { Card, Form, Button } from "react-bootstrap";
 import { useState } from "react";
 import "../styles/ContactForm.css"; // separate styling
 
-
 export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",
@@ -25,7 +24,7 @@ export default function Contact() {
     e.preventDefault();
 
     alert("Your message has been sent successfully! 🎉");
-
+    
     setFormData({
       name: "",
       email: "",
